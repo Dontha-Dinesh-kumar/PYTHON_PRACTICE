@@ -1,0 +1,5 @@
+a=(int(input(),2))
+b=int(input(),2)
+c=(bin(a ^ b))
+print(c)
+print((f"{c:b}"))

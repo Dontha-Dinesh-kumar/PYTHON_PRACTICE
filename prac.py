@@ -1,1 +1,2 @@
-x,y,z=map(int,input().split())
+s=input().strip()
+print(s.split())

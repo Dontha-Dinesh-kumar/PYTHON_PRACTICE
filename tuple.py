@@ -1,0 +1,5 @@
+a=(1,)
+print(type(a))
+print(a[0])
+(list(a).extend([5,9,10,12,"sai"]))
+print(a)
